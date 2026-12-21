@@ -228,9 +228,10 @@ function centerReel(){
 new ResizeObserver(centerReel).observe($('#reel'));
 new IntersectionObserver(([e])=>{shown=e.isIntersecting;refresh()}).observe($('#reel'));document.addEventListener('visibilitychange',refresh);examples(0);
 
-const titles={Framework:'Figure 3 · WeLike2Party! framework',Teaser:'Figure 1 · Human image animation',Pipeline:'In-context motion transfer',RARC:'Reference Asymmetric RoPE Conditioning',IBS:'Identity Binding Supervision',MotionTwin:'Figure 2 · MotionTwin curation',Stats:'Figure 5 · MotionTwin statistics',Results:'Figure 4 · Qualitative comparisons',Ablations:'Figure 7 · RARC ablation'};
+const titles={'rarc-ref-face':'Reference image · Face','rarc-ref-hands':'Reference image · Hands',Framework:'Figure 3 · WeLike2Party! framework',Teaser:'Figure 1 · Human image animation',Pipeline:'In-context motion transfer',RARC:'Reference Asymmetric RoPE Conditioning',IBS:'Identity Binding Supervision',MotionTwin:'Figure 2 · MotionTwin curation',Stats:'Figure 5 · MotionTwin statistics',Results:'Figure 4 · Qualitative comparisons',Ablations:'Figure 7 · RARC ablation'};
 function showFigure(name){
- dialog(titles[name],'<button class="zoomfigure" aria-label="Toggle full resolution"><img alt="'+titles[name]+'" src="'+base+name+'.png"></button>','figmodal');
+ const extension=name.startsWith('rarc-ref-')?'.jpeg':'.png';
+ dialog(titles[name],'<button class="zoomfigure" aria-label="Toggle full resolution"><img alt="'+titles[name]+'" src="'+base+name+extension+'"></button>','figmodal');
  $('.zoomfigure').onclick=e=>e.currentTarget.classList.toggle('actual');
  if(name==='Framework'){
   mb.innerHTML='<div class="chips figjump"><button data-jump="pipeline">Explore pipeline</button><button data-jump="rarc">Compare RARC</button><button data-jump="ibs">Trace IBS</button><button id="fullsize">Full size</button></div><div class="mapfigure"><img src="'+base+'Framework.png" alt="Overall pipeline, reference conditioning and identity supervision"><button aria-label="Explore pipeline diagram" data-jump="pipeline"></button><button aria-label="Explore RARC diagram" data-jump="rarc"></button><button aria-label="Explore IBS diagram" data-jump="ibs"></button></div>';
@@ -284,9 +285,39 @@ function method(which){
   function step(n){select($$('[data-stage]',methodRoot),'stage',n);const box=$('.focusbox');box.style.top=steps[n][2]+'%';box.style.height=steps[n][3]+'%'}
   $$('[data-stage]',methodRoot).forEach(b=>b.onclick=()=>step(+b.dataset.stage));step(0)
  }else if(which==='rarc'){
-  methodRoot.innerHTML='<div class="split"><div class="wipebox"><div id="wipe"><img id="before" alt="High-resolution reference with standard RoPE"><img id="after" alt="High-resolution reference with RARC"><div class="divline"><b>'+icon('drag')+'</b></div><span>Standard RoPE</span><span>RARC</span><input type="range" min="0" max="100" value="50" aria-label="Reveal standard RoPE on the left or RARC on the right"></div><div class="toolrow"><div class="chips"><button data-kind="face">Face</button><button data-kind="hands">Hands</button></div><div id="frames"></div></div></div><div class="story"><h3>Reference Asymmetric RoPE Conditioning</h3><p>More pixels help resolve small faces and fingers. A denser reference grid also stretches the position coordinates beyond the video grid. RARC rescales the spacing so extra detail fits within the same spatial range.</p>'+pic('RARC','Reference crops showing how RARC preserves faces and hands')+'<p class="hint">Drag the divider to compare the same frame. Both versions use the same high-resolution photo.</p>'+detail('Ablations','All frames from Figure 7')+'</div></div>';
+  methodRoot.innerHTML=`
+   <div class="split rarc-layout">
+    <div class="wipebox">
+     <div class="rarc-grid">
+      <div class="ref-label">Reference image</div>
+      <div class="wipe-labels"><span>Standard RoPE</span><span>RARC</span></div>
+      <button class="ref-photo" type="button" aria-label="Enlarge reference image">
+       <img id="rarc-photo" alt="">${expanded}
+      </button>
+      <div id="wipe">
+       <img id="before" alt="Generated frame with standard RoPE">
+       <img id="after" alt="Generated frame with RARC">
+       <div class="divline"><b>${icon('drag')}</b></div>
+       <input type="range" min="0" max="100" value="50" aria-label="Reveal standard RoPE on the left or RARC on the right">
+      </div>
+     </div>
+     <div class="toolrow"><div class="chips"><button data-kind="face">Face</button><button data-kind="hands">Hands</button></div><div id="frames"></div></div>
+    </div>
+    <div class="story">
+     <h3>Reference Asymmetric RoPE Conditioning</h3>
+     <p>More pixels help resolve small faces and fingers. A denser reference grid also stretches the position coordinates beyond the video grid. RARC rescales the spacing so extra detail fits within the same spatial range.</p>
+     ${pic('RARC','Reference crops showing how RARC preserves faces and hands')}
+     <p class="hint">Both methods use the photo on the left. Drag the divider to compare the same frame, or click the photo to enlarge it.</p>
+     ${detail('Ablations','All frames from Figure 7')}
+    </div>
+   </div>`;
   let type='face',frame=1;
   const change=()=>{const num=type==='face'?3:4;frame=(num+frame)%num;
+   const ref=$('.ref-photo'),photo=$('#rarc-photo'),name='rarc-ref-'+type;
+   if(ref.dataset.fig!==name){
+    ref.dataset.fig=name;photo.src=base+name+'.jpeg';
+    photo.alt=type==='face'?'Reference portrait of a woman in a white top':'Full-length reference photo of a dancer with pink hair in a black outfit';
+   }
    $('#before').src=base+type+'-hr-'+frame+'.jpeg';$('#after').src=base+type+'-rarc-'+frame+'.jpeg';
    $('#wipe').dataset.kind=type;select($$('[data-kind]',methodRoot).filter(e=>e.tagName==='BUTTON'),'kind',type);
    pager($('#frames'),'Frame',frame,num,delta=>{frame+=delta;change()})};
@@ -367,5 +398,6 @@ $('#copy').onclick=async function(){
  try{await navigator.clipboard.writeText(t);ok=true}catch{const r=document.createRange();r.selectNodeContents($('#bib'));getSelection().removeAllRanges();getSelection().addRange(r);ok=document.execCommand('copy')}
  this.innerHTML=ok?icon('check')+'Copied':'Select and copy';setTimeout(()=>this.innerHTML=icon('copy')+'Copy BibTeX',2300)
 };
-method('pipeline');twins();results();chart(0);
+method(location.hash==='#rarc'?'rarc':'pipeline');twins();results();chart(0);
+addEventListener('hashchange',()=>{if(location.hash==='#rarc')method('rarc')});
 
