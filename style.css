@@ -173,3 +173,9 @@ pre{font:14px/1.75 Consolas,monospace;background:var(--fog);border-radius:16px;p
 @media(max-width:960px){.rarc-grid{gap:8px}.rarc-grid .ref-label,.wipe-labels{font-size:12px}.rarc-layout .toolrow{gap:8px}.rarc-layout .chips button{padding:8px 11px;font-size:13px}.rarc-layout .pager{gap:5px;font-size:12px}.rarc-layout .pager .ic{width:28px;height:28px}}
 @media(max-width:480px){.rarc-grid{gap:7px}.rarc-grid .ref-label,.wipe-labels{font-size:11px}.ref-photo,#wipe{border-radius:9px}.ref-photo .zoom{width:24px;height:24px;right:5px;bottom:5px;font-size:12px}.rarc-grid .divline b{width:31px;height:31px;font-size:17px}}
 @media(max-width:360px){.rarc-grid .ref-label,.wipe-labels{font-size:10px}.rarc-layout .chips button{padding:7px 8px}.rarc-layout .pager{gap:3px}}
+
+.authors a{display:inline-block;white-space:nowrap;color:#503483;border-radius:4px;transition:color .17s}
+.authors a span{text-decoration:underline;text-decoration-color:#8350c64a;text-decoration-thickness:1px;text-underline-offset:.23em;transition:text-decoration-color .17s}
+.authors a:is(:hover,:focus-visible){color:#af3775}
+.authors a:is(:hover,:focus-visible) span{text-decoration-color:currentColor}
+.authors a:focus-visible{outline:2px solid #8e64c6;outline-offset:4px}
