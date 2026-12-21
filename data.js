@@ -39,13 +39,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/teaser/teaser-solo-dance-shorts_1-person_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/teaser/teaser-solo-dance-shorts_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/teaser-3.mp4",
+          "poster": "assets/seedvr2-7b-sharp/teaser-3.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/teaser/teaser-solo-dance-shorts_1-person_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/teaser/teaser-solo-dance-shorts_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       },
       "title": "Single-person motion transfer"
@@ -71,13 +80,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/teaser/teaser-duet-dance-shorts_2-people_ours.mp4",
-          "width": 448,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/teaser/teaser-duet-dance-shorts_2-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/teaser-1.mp4",
+          "poster": "assets/seedvr2-7b-sharp/teaser-1.jpg",
+          "width": 896,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/teaser/teaser-duet-dance-shorts_2-people_ours.mp4",
+            "width": 448,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/teaser/teaser-duet-dance-shorts_2-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       },
       "title": "Two-person interaction"
@@ -103,13 +121,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/teaser/teaser-group-dance-video_5-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
-          "poster": "assets/posters/teaser/teaser-group-dance-video_5-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/teaser-2.mp4",
+          "poster": "assets/seedvr2-7b-sharp/teaser-2.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/teaser/teaser-group-dance-video_5-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "poster": "assets/posters/teaser/teaser-group-dance-video_5-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       },
       "title": "Five-person choreography"
@@ -191,13 +218,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-01_1-person_ours.mp4",
-          "width": 448,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-01_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-01.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-01.jpg",
+          "width": 896,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-01_1-person_ours.mp4",
+            "width": 448,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-01_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -276,13 +312,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-02_1-person_ours.mp4",
-          "width": 512,
-          "height": 736,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-02_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-02.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-02.jpg",
+          "width": 1024,
+          "height": 1472,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-02_1-person_ours.mp4",
+            "width": 512,
+            "height": 736,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-02_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -361,13 +406,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-03_1-person_ours.mp4",
-          "width": 512,
-          "height": 736,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-03_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-03.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-03.jpg",
+          "width": 1024,
+          "height": 1472,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-03_1-person_ours.mp4",
+            "width": 512,
+            "height": 736,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-03_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -446,13 +500,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-04_1-person_ours.mp4",
-          "width": 448,
-          "height": 864,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-04_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-04.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-04.jpg",
+          "width": 896,
+          "height": 1728,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-04_1-person_ours.mp4",
+            "width": 448,
+            "height": 864,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-04_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -531,13 +594,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-05_1-person_ours.mp4",
-          "width": 448,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-05_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-05.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-05.jpg",
+          "width": 896,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-05_1-person_ours.mp4",
+            "width": 448,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-05_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -598,13 +670,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/3-people/example-11_3-people_ours.mp4",
-          "width": 448,
-          "height": 864,
-          "duration": 5.0625,
-          "poster": "assets/posters/3-people/example-11_3-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-11.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-11.jpg",
+          "width": 896,
+          "height": 1728,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/3-people/example-11_3-people_ours.mp4",
+            "width": 448,
+            "height": 864,
+            "duration": 5.0625,
+            "poster": "assets/posters/3-people/example-11_3-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -665,13 +746,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/4-people/example-13_4-people_ours.mp4",
-          "width": 448,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/4-people/example-13_4-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-13.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-13.jpg",
+          "width": 896,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-13_4-people_ours.mp4",
+            "width": 448,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/4-people/example-13_4-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -732,13 +822,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/2-people/example-15_2-people_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/2-people/example-15_2-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-15.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-15.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/2-people/example-15_2-people_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/2-people/example-15_2-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       },
       "modelOrder": [
@@ -805,13 +904,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/2-people/example-20_2-people_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/2-people/example-20_2-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-20.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-20.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/2-people/example-20_2-people_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/2-people/example-20_2-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       },
       "modelOrder": [
@@ -878,13 +986,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/2-people/example-21_2-people_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/2-people/example-21_2-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-21.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-21.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/2-people/example-21_2-people_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/2-people/example-21_2-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -945,13 +1062,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/2-people/example-22_2-people_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/2-people/example-22_2-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-22.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-22.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/2-people/example-22_2-people_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/2-people/example-22_2-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -1012,13 +1138,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-25_1-person_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-25_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-25.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-25.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-25_1-person_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-25_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -1079,13 +1214,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/2-people/example-29_2-people_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/2-people/example-29_2-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-29.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-29.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/2-people/example-29_2-people_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/2-people/example-29_2-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -1146,13 +1290,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/2-people/example-30_2-people_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/2-people/example-30_2-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-30.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-30.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/2-people/example-30_2-people_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/2-people/example-30_2-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -1213,13 +1366,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-33_1-person_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-33_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-33.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-33.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-33_1-person_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-33_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -1280,13 +1442,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/1-person/example-38_1-person_ours.mp4",
-          "width": 480,
-          "height": 832,
-          "duration": 5.0625,
-          "poster": "assets/posters/1-person/example-38_1-person_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-38.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-38.jpg",
+          "width": 960,
+          "height": 1664,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/1-person/example-38_1-person_ours.mp4",
+            "width": 480,
+            "height": 832,
+            "duration": 5.0625,
+            "poster": "assets/posters/1-person/example-38_1-person_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         }
       }
     },
@@ -1311,13 +1482,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/5-people/example-43_5-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
-          "poster": "assets/posters/5-people/example-43_5-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-43.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-43.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/5-people/example-43_5-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "poster": "assets/posters/5-people/example-43_5-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         },
         "multianimate": {
           "src": "assets/media/5-people/example-43_5-people_multianimate.mp4",
@@ -1385,13 +1565,22 @@ window.SUPPLEMENT_DATA = {
           "frameCount": 81
         },
         "ours": {
-          "src": "assets/media/5-people/example-52_5-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
-          "poster": "assets/posters/5-people/example-52_5-people_ours_poster.jpg",
+          "src": "assets/seedvr2-7b-sharp/example-52.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-52.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
-          "frameCount": 81
+          "frameCount": 81,
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/5-people/example-52_5-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "poster": "assets/posters/5-people/example-52_5-people_ours_poster.jpg",
+            "fps": 16,
+            "frameCount": 81
+          }
         },
         "multianimate": {
           "src": "assets/media/5-people/example-52_5-people_multianimate.mp4",
@@ -1465,13 +1654,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/4-people/example-63_4-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/4-people/example-63_4-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-63.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-63.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/4-people/example-63_4-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-63_4-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/4-people/example-63_4-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/4-people/example-63_4-people_multianimate.mp4",
@@ -1538,13 +1736,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/4-people/example-65_4-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/4-people/example-65_4-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-65.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-65.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/4-people/example-65_4-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-65_4-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/4-people/example-65_4-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/4-people/example-65_4-people_multianimate.mp4",
@@ -1611,13 +1818,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/4-people/example-70_4-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/4-people/example-70_4-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-70.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-70.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/4-people/example-70_4-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-70_4-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/4-people/example-70_4-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/4-people/example-70_4-people_multianimate.mp4",
@@ -1720,13 +1936,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/4-people/example-72_4-people_scail2_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/4-people/example-72_4-people_ours.mp4",
-          "width": 768,
-          "height": 416,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-72.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-72.jpg",
+          "width": 1536,
+          "height": 832,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/4-people/example-72_4-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-72_4-people_ours.mp4",
+            "width": 768,
+            "height": 416,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/4-people/example-72_4-people_ours_poster.jpg"
+          }
         }
       }
     },
@@ -1757,13 +1982,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/4-people/example-74_4-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/4-people/example-74_4-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-74.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-74.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/4-people/example-74_4-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-74_4-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/4-people/example-74_4-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/4-people/example-74_4-people_multianimate.mp4",
@@ -1830,13 +2064,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/4-people/example-79_4-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/4-people/example-79_4-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-79.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-79.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/4-people/example-79_4-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-79_4-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/4-people/example-79_4-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/4-people/example-79_4-people_multianimate.mp4",
@@ -1903,13 +2146,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/4-people/example-82_4-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/4-people/example-82_4-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-82.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-82.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/4-people/example-82_4-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/4-people/example-82_4-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/4-people/example-82_4-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/4-people/example-82_4-people_multianimate.mp4",
@@ -1976,13 +2228,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/5-people/example-99_5-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/5-people/example-99_5-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-99.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-99.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/5-people/example-99_5-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/5-people/example-99_5-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/5-people/example-99_5-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/5-people/example-99_5-people_multianimate.mp4",
@@ -2023,79 +2284,6 @@ window.SUPPLEMENT_DATA = {
       }
     },
     {
-      "id": "example-104",
-      "source": "additional-20260923",
-      "people": 7,
-      "layout": "landscape",
-      "modelOrder": [
-        "multianimate",
-        "wan-animate-2",
-        "scail2",
-        "ours"
-      ],
-      "media": {
-        "reference": {
-          "src": "assets/media/7-people/example-104_7-people_reference.png",
-          "width": 3552,
-          "height": 1998
-        },
-        "driving": {
-          "src": "assets/media/7-people/example-104_7-people_driving.mp4",
-          "width": 1092,
-          "height": 614,
-          "duration": 5.0625,
-          "fps": 16,
-          "frameCount": 81,
-          "poster": "assets/posters/7-people/example-104_7-people_driving_poster.jpg"
-        },
-        "ours": {
-          "src": "assets/media/7-people/example-104_7-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
-          "fps": 16,
-          "frameCount": 81,
-          "poster": "assets/posters/7-people/example-104_7-people_ours_poster.jpg"
-        },
-        "multianimate": {
-          "src": "assets/media/7-people/example-104_7-people_multianimate.mp4",
-          "width": 832,
-          "height": 480,
-          "duration": 5.0625,
-          "fps": 16,
-          "frameCount": 81,
-          "poster": "assets/posters/7-people/example-104_7-people_multianimate_poster.jpg"
-        },
-        "wan-animate-2": {
-          "src": "assets/media/7-people/example-104_7-people_wan-animate-2.mp4",
-          "width": 824,
-          "height": 464,
-          "duration": 5.0625,
-          "fps": 16,
-          "frameCount": 81,
-          "poster": "assets/posters/7-people/example-104_7-people_wan-animate-2_poster.jpg"
-        },
-        "scail": {
-          "src": "assets/media/7-people/example-104_7-people_scail.mp4",
-          "width": 832,
-          "height": 480,
-          "duration": 5.0625,
-          "poster": "assets/posters/7-people/example-104_7-people_scail_poster.jpg",
-          "fps": 16,
-          "frameCount": 81
-        },
-        "scail2": {
-          "src": "assets/media/7-people/example-104_7-people_scail2.mp4",
-          "width": 832,
-          "height": 480,
-          "duration": 5.0625,
-          "fps": 16,
-          "frameCount": 81,
-          "poster": "assets/posters/7-people/example-104_7-people_scail2_poster.jpg"
-        }
-      }
-    },
-    {
       "id": "example-106",
       "source": "additional-20260923",
       "people": 7,
@@ -2122,13 +2310,22 @@ window.SUPPLEMENT_DATA = {
           "poster": "assets/posters/7-people/example-106_7-people_driving_poster.jpg"
         },
         "ours": {
-          "src": "assets/media/7-people/example-106_7-people_ours.mp4",
-          "width": 832,
-          "height": 448,
-          "duration": 5.0625,
+          "src": "assets/seedvr2-7b-sharp/example-106.mp4",
+          "poster": "assets/seedvr2-7b-sharp/example-106.jpg",
+          "width": 1664,
+          "height": 896,
           "fps": 16,
           "frameCount": 81,
-          "poster": "assets/posters/7-people/example-106_7-people_ours_poster.jpg"
+          "duration": 5.0625,
+          "original": {
+            "src": "assets/media/7-people/example-106_7-people_ours.mp4",
+            "width": 832,
+            "height": 448,
+            "duration": 5.0625,
+            "fps": 16,
+            "frameCount": 81,
+            "poster": "assets/posters/7-people/example-106_7-people_ours_poster.jpg"
+          }
         },
         "multianimate": {
           "src": "assets/media/7-people/example-106_7-people_multianimate.mp4",
@@ -3045,5 +3242,23 @@ window.SUPPLEMENT_DATA = {
         }
       }
     }
-  ]
+  ],
+  "ibsResult": {
+    "src": "assets/seedvr2-7b-sharp/ibs-05.mp4",
+    "poster": "assets/seedvr2-7b-sharp/ibs-05.jpg",
+    "width": 1664,
+    "height": 896,
+    "fps": 30,
+    "frameCount": 81,
+    "duration": 2.7,
+    "original": {
+      "src": "assets/project/ibs-ours.mp4",
+      "poster": "assets/project/ibs-ours.jpg",
+      "width": 832,
+      "height": 448,
+      "fps": 30,
+      "frameCount": 81,
+      "duration": 2.7
+    }
+  }
 };

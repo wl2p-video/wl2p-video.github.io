@@ -52,5 +52,11 @@ window.PADDING_CROPS = {
     "y": 0,
     "width": 530,
     "height": 800
+  },
+  "assets/seedvr2-7b-sharp/teaser-3.mp4": {
+    "x": 0,
+    "y": 28,
+    "width": 960,
+    "height": 1622
   }
 };

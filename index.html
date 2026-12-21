@@ -1,62 +1,87 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="author" content="Sangeyl Lee, Seunghyun Shin, Seungho Park, Wooseok Jeon, Hae-Gon Jeon">
-  <meta name="description" content="WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation. Project page.">
-  <meta name="color-scheme" content="light">
-  <title>WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation</title>
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="title-fit.js"></script>
-  <script defer src="data.js"></script>
-  <script defer src="curation.js"></script>
-  <script defer src="player-core.js"></script>
-  <script defer src="padding-map.js"></script>
-  <script defer src="app.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WeLike2Party! · ICLR 2027 · Multi-Human Image Animation</title>
+<meta name="description" content="Transfer motion from a video to the people in a photo. Explore WeLike2Party!, its motion transfer model, and the paired MotionTwin dataset.">
+<meta name="author" content="Sangeyl Lee, Seunghyun Shin, Seungho Park, Wooseok Jeon, Hae-Gon Jeon">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script><script defer src="curation.js"></script><script defer src="padding-map.js"></script><script defer src="site.js"></script>
 </head>
 <body>
-  <header class="page-header">
-    <h1 class="title"><span class="paper-name">WeLike2Party!</span> <span class="paper-subtitle"><span class="paper-title-line">In-Context Motion Transfer for</span><br>Multi-Human Image Animation</span></h1>
-    <div class="authors">
-      <div class="author-name">Sangeyl Lee<sup>1</sup></div>
-      <div class="author-name">Seunghyun Shin<sup>2</sup></div>
-      <div class="author-name">Seungho Park<sup>1</sup></div>
-      <div class="author-name">Wooseok Jeon<sup>1</sup></div>
-      <div class="author-name">Hae-Gon Jeon<sup>1,&dagger;</sup></div>
-    </div>
-    <div class="affiliations">
-      <span><sup>1</sup>Department of Artificial Intelligence, Yonsei University</span>
-      <span><sup>2</sup>AI Graduate School, GIST</span>
-    </div>
-    <div class="corresponding"><sup>&dagger;</sup>Corresponding author</div>
-    <div class="venue">Under Review</div>
-    <nav class="paper-links" aria-label="Paper links">
-      <a class="link-button" href="https://arxiv.org/abs/2609.36937" target="_blank" rel="noopener">Paper (arXiv)</a>
-      <span class="link-button is-disabled" aria-disabled="true">Code <small>(Coming Soon)</small></span>
-      <span class="link-button is-disabled" aria-disabled="true">Data <small>(Coming Soon)</small></span>
-    </nav>
-  </header>
-  <main class="content">
-    <section id="teaser" aria-label="Teaser">
-      <div id="teaser-grid" class="teaser-grid"></div>
-    </section>
-    <section id="comparisons" aria-labelledby="comparisons-heading">
-      <h2 id="comparisons-heading">Main Qualitative Comparison</h2>
-      <div id="main-comparison-list" class="main-comparison-list" aria-label="Main qualitative comparisons"></div>
-      <h2>Additional Qualitative Comparison</h2>
-      <div id="comparison-list" class="comparison-list"></div>
-    </section>
-    <section id="dataset" aria-labelledby="dataset-heading">
-      <h2 id="dataset-heading">Sample Video of MotionTwin Dataset</h2>
-      <div id="dataset-list" class="comparison-list"></div>
-    </section>
-    <details id="additional-baseline-section" class="baseline-section">
-      <summary>Additional Baseline Comparison (Single Person)</summary>
-      <div id="additional-baseline-list"></div>
-    </details>
-  </main>
-  <dialog id="media-dialog" aria-label="Expanded media"><div class="dialog-top"><span id="dialog-title"></span><button type="button" id="close-dialog" aria-label="Close expanded media">×</button></div><div id="dialog-content"></div></dialog>
-  <noscript><p class="no-script">Enable JavaScript to view the video comparisons.</p></noscript>
-</body>
-</html>
+<a class="skip" href="#method">Skip to the method</a>
+<header><div class="navwrap">
+<a href="#home" class="logo"><img src="mark.svg" alt="" width="34" height="34">WeLike2Party!</a>
+<nav id="nav"><a href="#home" class="active">Overview</a><a href="#method">Method</a><a href="#dataset">MotionTwin</a><a href="#results">Results</a></nav>
+<div class="end"><a href="#citation" class="btn cite"><i data-icon="quote"></i>BibTeX</a><button id="menu" class="ic mobile" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><i data-icon="menu"></i></button></div>
+</div></header>
+<main>
+<section id="home">
+<div class="intro">
+<div id="sprinkles" aria-hidden="true"></div>
+<div class="venue"><span class="leaf"></span>ICLR 2027<span class="leaf"></span></div>
+<h1><span>WeLike2Party!</span><small>In-Context Motion Transfer for Multi-Human Image Animation</small></h1>
+<p class="authors"><span>Sangeyl Lee<sup>1</sup></span><span>Seunghyun Shin<sup>2</sup></span><span>Seungho Park<sup>1</sup></span><span>Wooseok Jeon<sup>1</sup></span><span>Hae-Gon Jeon<sup>1,†</sup></span></p>
+<div class="affiliations"><span><sup>1</sup>Department of Artificial Intelligence, Yonsei University</span><span><sup>2</sup>AI Graduate School, GIST</span><span><sup>†</sup>Corresponding author</span></div>
+<div class="actions">
+<div class="paper-actions"><button class="btn primary" data-demo="full"><i data-icon="play"></i>Watch video <span>2:00</span></button><a class="btn dark" href="assets/project/WeLike2Party.pdf" target="_blank" rel="noopener"><i data-icon="file"></i>Paper</a><a class="btn" href="https://arxiv.org/abs/2609.36937" target="_blank" rel="noopener"><i data-icon="arxiv"></i>arXiv<i data-icon="up"></i></a></div>
+<div class="resources">
+<button class="btn release" id="github-code" type="button" disabled title="Code on GitHub · Coming soon" aria-label="Code on GitHub, coming soon">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 6 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></svg>
+Code <small>Coming soon</small>
+</button>
+<button class="btn release" id="huggingface-data" type="button" disabled title="MotionTwin dataset on Hugging Face · Coming soon" aria-label="MotionTwin dataset on Hugging Face, coming soon">
+<span class="hf" aria-hidden="true">🤗</span>Data <small>Coming soon</small>
+</button>
+</div>
+</div>
+</div>
+<div class="showcase" role="region" aria-label="Generated examples" aria-roledescription="carousel">
+<div class="reel" id="reel"></div>
+<div class="transport"><button class="ic" data-step="-1" aria-label="Previous examples"><i data-icon="left"></i></button><div id="dots"></div><button class="ic" data-step="1" aria-label="Next examples"><i data-icon="right"></i></button><b></b><button class="ic" id="pause" aria-label="Pause examples"><i data-icon="pause"></i></button></div>
+</div>
+</section>
+<section class="block introtext" aria-labelledby="abstract"><div class="wrap">
+<h2 id="abstract">Abstract</h2>
+<p>WeLike2Party! animates people in a single photo using the motion of a driving video. When two dancers cross paths, the model needs to keep each person’s appearance attached to the right movement. It learns this correspondence from pairs of videos in <a href="#dataset">MotionTwin</a> that share the same motion and camera path.</p>
+<p>Our model reads the driving video directly. <a href="#method" data-tab="rarc">Reference Asymmetric RoPE Conditioning</a> preserves small details in faces and hands, while <a href="#method" data-tab="ibs">Identity Binding Supervision</a> teaches the model which person to follow. At inference, it needs no pose estimator or per-person masks.</p>
+<div class="links"><button data-fig="Teaser">View Figure 1 <i data-icon="expand"></i></button><button data-demo="short"><i data-icon="play"></i>Group dance highlights</button></div>
+</div></section>
+<section id="method" class="block tint"><div class="wrap">
+<div class="heading"><div><div class="kicker">Method</div><h2>How WeLike2Party! works</h2></div><button class="link" data-fig="Framework">Full Figure 3 <i data-icon="expand"></i></button></div>
+<div class="tabs" id="methods" role="group" aria-label="Method"><button data-tab="pipeline">Pipeline</button><button data-tab="rarc">RARC</button><button data-tab="ibs">IBS</button></div>
+<div id="methodbody"></div>
+</div></section>
+<section id="dataset" class="block"><div class="wrap">
+<div class="heading"><div><div class="kicker">Dataset</div><h2>MotionTwin</h2></div><button class="link" data-fig="Stats">Dataset statistics <i data-icon="expand"></i></button></div>
+<p class="lead">Two casts perform the same motion along the same camera path. Across <strong>14,427 pairs</strong> and <strong>84.3 hours</strong> of video, the people, clothing and scenery change while the timing stays aligned.</p>
+<div class="toolrow"><div class="chips" id="counts" role="group" aria-label="People per video"></div><div id="pairs"></div></div>
+<div id="twins"></div>
+<div class="heading minor"><h3>Building the dataset</h3><button class="link" data-fig="MotionTwin">Figure 2 <i data-icon="expand"></i></button></div>
+<div class="process"><img src="assets/project/MotionTwin.png" loading="lazy" alt="Motion collection, filtering, appearance sampling and paired rendering"><div id="stages"></div></div>
+<div class="stagecopy" id="stagecopy" aria-live="polite"></div>
+</div></section>
+<section id="results" class="block tint"><div class="wrap">
+<div class="heading"><div><div class="kicker">Results</div><h2>Compare the same motion</h2></div><button class="link" data-fig="Results">Figure 4 <i data-icon="expand"></i></button></div>
+<p class="lead">Pick a scene and a baseline. Pause or scrub the videos together to follow each person as the group changes formation.</p>
+<div id="chooser"></div><div id="comparison"></div>
+<div class="heading minor"><h3>MotionTwin-Bench</h3><a class="link" href="assets/project/WeLike2Party.pdf#page=8" target="_blank" rel="noopener">Table 1 <i data-icon="up"></i></a></div>
+<div class="numbers"><div><h4>Identity assignment accuracy</h4><p>A frame counts as correct only if every person follows the assigned motion. The overlap subset includes frames where two people’s bounding boxes have an IoU above 0.1.</p><div class="chips" id="metric"><button data-metric="0">All frames</button><button data-metric="1">Overlap</button></div></div><div id="bars" aria-live="polite"></div></div>
+</div></section>
+<section id="citation" class="block"><div class="wrap">
+<div class="heading"><h2>Citation</h2><button id="copy" class="btn"><i data-icon="copy"></i>Copy BibTeX</button></div>
+<pre id="bib">@article{lee2026welike2party,
+  title={WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation},
+  author={Lee, Sangeyl and Shin, Seunghyun and Park, Seungho and Jeon, Wooseok and Jeon, Hae-Gon},
+  journal={arXiv preprint arXiv:2609.36937},
+  year={2026}
+}</pre>
+<p class="note">Code and dataset downloads are not yet available. The examples above are available for viewing.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="logo" href="#home"><img src="mark.svg" alt="" width="30" height="30">WeLike2Party!</a><a class="link" href="#home">Back to top <i data-icon="top"></i></a></div></footer>
+<dialog id="modal" aria-labelledby="modaltitle"><div class="modalhead"><strong id="modaltitle"></strong><button class="ic" id="close" aria-label="Close"><i data-icon="close"></i></button></div><div id="modalbody"></div></dialog>
+<noscript>Please enable JavaScript to explore the videos and interactive figures.</noscript>
+</body></html>
