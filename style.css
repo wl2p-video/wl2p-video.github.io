@@ -148,13 +148,16 @@ pre{font:14px/1.75 Consolas,monospace;background:var(--fog);border-radius:16px;p
 @media(max-width:390px){#subsets button{font-size:11px;padding:8px 6px}.transport{gap:6px}}
 
 .actions .paper-actions,.actions .resources{display:flex;align-items:center;justify-content:center;gap:inherit}
-.actions .btn.release{cursor:default;opacity:1;color:#3b354a;padding-inline:16px;gap:8px;background:#fff;box-shadow:0 2px 3px #321b4505;transform:none}
+.actions .btn.release{color:#3b354a;padding-inline:18px;gap:8px}
+.actions .btn.release:is(:hover,:focus-visible){border-color:#bba0e2;color:var(--purple);background:#fcf9ff}
+.dataset-link{display:inline-flex;align-items:center;gap:4px;color:var(--purple);font-weight:650;font-size:.9em}
+.dataset-link:hover{text-decoration:underline;text-underline-offset:4px}
+#citation .links{gap:12px 24px;flex-wrap:wrap}
 .release svg{width:19px;height:19px;color:#24202f}
 .release .hf{font:19px/1 "Segoe UI Emoji","Apple Color Emoji",sans-serif}
-.release small{font:580 11px/1.1 Inter,sans-serif;letter-spacing:-.015em;color:#71588f;background:#f5effc;padding:5px 7px;border-radius:12px}
-@media(max-width:960px){.actions{flex-direction:column;gap:11px}.actions .btn.release{height:41px;font-size:14px;padding-inline:13px}}
-@media(max-width:760px){.actions{gap:8px}.actions .btn.release{padding-inline:10px;gap:6px}.release small{font-size:10px;padding:4px 6px}}
-@media(max-width:385px){.actions .btn.release{font-size:13px;padding-inline:8px;gap:4px}.release small{font-size:9px;padding:4px}.release svg{width:16px;height:16px}.release .hf{font-size:16px}}
+@media(max-width:980px){.actions{flex-direction:column;gap:11px}.actions .btn.release{height:41px;font-size:14px;padding-inline:13px}}
+@media(max-width:760px){.actions{gap:8px}.actions .btn.release{padding-inline:10px;gap:6px}}
+@media(max-width:385px){.actions .btn.release{font-size:13px;padding-inline:8px;gap:4px}.release svg{width:16px;height:16px}.release .hf{font-size:16px}}
 @media(max-width:350px){.actions .paper-actions{gap:5px}.paper-actions .btn{padding-inline:7px}}
 
 /* Figure 7. Keep the input portrait fully visible beside the movable divider. */

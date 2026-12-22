@@ -6,8 +6,18 @@
 <title>WeLike2Party! · ICLR 2027 · Multi-Human Image Animation</title>
 <meta name="description" content="Transfer motion from a video to the people in a photo. Explore WeLike2Party!, its motion transfer model, and the paired MotionTwin dataset.">
 <meta name="author" content="Sangeyl Lee, Seunghyun Shin, Seungho Park, Wooseok Jeon, Hae-Gon Jeon">
+<link rel="canonical" href="https://wl2p-video.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wl2p-video.github.io/">
+<meta property="og:title" content="WeLike2Party! · ICLR 2027">
+<meta property="og:description" content="In-Context Motion Transfer for Multi-Human Image Animation. Explore the videos, inference code, model weights and MotionTwin dataset.">
+<meta property="og:image" content="https://wl2p-video.github.io/assets/project/social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Five dancers in a reference photo follow the motion of a different group in a driving video.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=authors1">
+<link rel="stylesheet" href="style.css?v=release1">
 <script defer src="data.js"></script><script defer src="curation.js"></script><script defer src="padding-map.js"></script><script defer src="site.js?v=rarc1"></script>
 </head>
 <body>
@@ -28,13 +38,9 @@
 <div class="actions">
 <div class="paper-actions"><button class="btn primary" data-demo="full"><i data-icon="play"></i>Watch video <span>2:00</span></button><a class="btn dark" href="assets/project/WeLike2Party.pdf" target="_blank" rel="noopener"><i data-icon="file"></i>Paper</a><a class="btn" href="https://arxiv.org/abs/2609.36937" target="_blank" rel="noopener"><i data-icon="arxiv"></i>arXiv<i data-icon="up"></i></a></div>
 <div class="resources">
-<button class="btn release" id="github-code" type="button" disabled title="Code on GitHub · Coming soon" aria-label="Code on GitHub, coming soon">
-<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 6 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></svg>
-Code <small>Coming soon</small>
-</button>
-<button class="btn release" id="huggingface-data" type="button" disabled title="MotionTwin dataset on Hugging Face · Coming soon" aria-label="MotionTwin dataset on Hugging Face, coming soon">
-<span class="hf" aria-hidden="true">🤗</span>Data <small>Coming soon</small>
-</button>
+<a class="btn release" id="github-code" href="https://github.com/wl2p-video/WeLike2Party" target="_blank" rel="noopener noreferrer" title="Inference code on GitHub" aria-label="Code on GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.3 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 6 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.9 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"/></svg>Code</a>
+<a class="btn release" id="huggingface-model" href="https://huggingface.co/wl2p-video/WeLike2Party" target="_blank" rel="noopener noreferrer" title="WeLike2Party! weights on Hugging Face" aria-label="Model weights on Hugging Face"><span class="hf" aria-hidden="true">🤗</span>Model</a>
+<a class="btn release" id="huggingface-data" href="https://huggingface.co/datasets/wl2p-video/MotionTwin" target="_blank" rel="noopener noreferrer" title="MotionTwin on Hugging Face" aria-label="MotionTwin dataset on Hugging Face"><span class="hf" aria-hidden="true">🤗</span>Dataset</a>
 </div>
 </div>
 </div>
@@ -56,7 +62,7 @@ Code <small>Coming soon</small>
 </div></section>
 <section id="dataset" class="block"><div class="wrap">
 <div class="heading"><div><div class="kicker">Dataset</div><h2>MotionTwin</h2></div><button class="link" data-fig="Stats">Dataset statistics <i data-icon="expand"></i></button></div>
-<p class="lead">Two casts perform the same motion along the same camera path. Across <strong>14,427 pairs</strong> and <strong>84.3 hours</strong> of video, the people, clothing and scenery change while the timing stays aligned.</p>
+<p class="lead">Two casts perform the same motion along the same camera path. Across <strong>14,427 pairs</strong> and <strong>84.3 hours</strong> of video, the people, clothing and scenery change while the timing stays aligned. <a class="dataset-link" href="https://huggingface.co/datasets/wl2p-video/MotionTwin" target="_blank" rel="noopener noreferrer">Get MotionTwin on Hugging Face <i data-icon="up"></i></a></p>
 <div class="toolrow"><div class="chips" id="counts" role="group" aria-label="People per video"></div><div id="pairs"></div></div>
 <div id="twins"></div>
 <div class="heading minor"><h3>Building the dataset</h3><button class="link" data-fig="MotionTwin">Figure 2 <i data-icon="expand"></i></button></div>
@@ -78,7 +84,11 @@ Code <small>Coming soon</small>
   journal={arXiv preprint arXiv:2609.36937},
   year={2026}
 }</pre>
-<p class="note">Code and dataset downloads are not yet available. The examples above are available for viewing.</p>
+<div class="links">
+<a class="link" href="https://github.com/wl2p-video/WeLike2Party" target="_blank" rel="noopener noreferrer">Inference code <i data-icon="up"></i></a>
+<a class="link" href="https://huggingface.co/wl2p-video/WeLike2Party" target="_blank" rel="noopener noreferrer">Model weights <i data-icon="up"></i></a>
+<a class="link" href="https://huggingface.co/datasets/wl2p-video/MotionTwin" target="_blank" rel="noopener noreferrer">MotionTwin dataset <i data-icon="up"></i></a>
+</div>
 </div></section>
 </main>
 <footer><div class="wrap"><a class="logo" href="#home"><img src="mark.svg" alt="" width="30" height="30">WeLike2Party!</a><a class="link" href="#home">Back to top <i data-icon="top"></i></a></div></footer>
